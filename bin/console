@@ -1,6 +1,13 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
+# Interactive console for the Relinkly gem
+#
+# Provides an IRB session with the Relinkly gem loaded,
+# allowing for interactive exploration and testing of the API.
+#
+# Usage: bin/console
+
 require "bundler/setup"
 require "relinkly"
 

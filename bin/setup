@@ -1,4 +1,11 @@
 #!/usr/bin/env bash
+# Setup script for the Relinkly gem
+#
+# Installs all dependencies and performs setup tasks
+# for development of the gem.
+#
+# Usage: bin/setup
+
 set -euo pipefail
 IFS=$'\n\t'
 set -vx

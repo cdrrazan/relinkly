@@ -1,8 +1,11 @@
 require "spec_helper"
 
 describe Relinkly do
-  it "has a version number" do
-    expect(Relinkly::VERSION).not_to be nil
+  describe "VERSION" do
+    it "has a version number" do
+      expect(Relinkly::VERSION).not_to be_nil
+      expect(Relinkly::VERSION).to be_a(String)
+    end
   end
 
   describe '#configure' do
@@ -12,9 +15,12 @@ describe Relinkly do
       end
     end
 
+    after do
+      Relinkly.configuration.api_key = nil
+    end
+
     it 'has a configurable api key' do
-      key = Relinkly.api_key
-      expect(key).to eq '123456789'
+      expect(Relinkly.api_key).to eq '123456789'
     end
   end
 end
