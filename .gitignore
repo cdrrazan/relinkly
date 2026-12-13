@@ -9,3 +9,10 @@
 /tmp/
 *.gem
 .idea
+/vendor/bundle/
+.rspec_status
+.env
+.env.*
+!.env.example
+.DS_Store
+CLAUDE.local.md
