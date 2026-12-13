@@ -22,8 +22,10 @@ Gem::Specification.new do |spec|
     "rubygems_mfa_required" => "true"
   }
 
-  spec.files         = `git ls-files -z`.split("\x0").reject do |f|
-    f.match(%r{^(test|spec|features)/})
+  # Ship only the library and its user-facing docs; repo tooling
+  # (.github/, docs/, specs, CLAUDE.md) stays out of the gem.
+  spec.files         = `git ls-files -z`.split("\x0").select do |f|
+    f.start_with?("lib/") || %w[LICENSE.txt README.md CHANGELOG.md].include?(f)
   end
   spec.bindir        = "exe"
   spec.executables   = spec.files.grep(%r{^exe/}) { |f| File.basename(f) }
