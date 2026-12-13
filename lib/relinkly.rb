@@ -26,7 +26,7 @@ require 'relinkly/script'
 #   link = api.shorten('https://example.com')
 #   puts link.short_url
 #
-# @version 1.1.3
+# @see Relinkly::VERSION
 module Relinkly
   class << self
     attr_accessor :configuration
