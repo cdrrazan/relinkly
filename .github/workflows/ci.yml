@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [master, main, develop]
+  pull_request:
+    branches: [master, main, develop]
+
+permissions:
+  contents: read
+
+jobs:
+  lint-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          # Version comes from .ruby-version
+          # The gemspec pins bundler ~> 2.6.2, so the default Bundler 4 would fail to resolve
+          bundler: "2.6.9"
+          bundler-cache: true
+
+      - name: Lint
+        run: bundle exec standardrb
+
+      - name: Build gem
+        run: gem build relinkly.gemspec
+
+      # The spec suite fails to load on master (NameError in
+      # spec/configuration_spec.rb). Add `bundle exec rspec` here once fixed.
