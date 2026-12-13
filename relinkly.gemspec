@@ -9,10 +9,18 @@ Gem::Specification.new do |spec|
   spec.authors       = ["Rajan Bhattarai"]
   spec.email         = ["rajan@rajanbhattarai.com"]
 
-  spec.summary       = "A Ruby wrapper for the Rebrandly API "
+  spec.summary       = "A Ruby wrapper for the Rebrandly API"
   spec.description   = "Easily create short links on your ruby apps using Rebrandly API."
   spec.homepage      = "https://github.com/cdrrazan/relinkly"
   spec.license       = "MIT"
+
+  spec.metadata = {
+    "homepage_uri" => spec.homepage,
+    "source_code_uri" => "https://github.com/cdrrazan/relinkly",
+    "changelog_uri" => "https://github.com/cdrrazan/relinkly/blob/master/CHANGELOG.md",
+    "bug_tracker_uri" => "https://github.com/cdrrazan/relinkly/issues",
+    "rubygems_mfa_required" => "true"
+  }
 
   spec.files         = `git ls-files -z`.split("\x0").reject do |f|
     f.match(%r{^(test|spec|features)/})
