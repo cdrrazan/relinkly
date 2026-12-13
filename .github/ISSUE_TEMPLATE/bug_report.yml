@@ -1,0 +1,38 @@
+name: Bug report
+description: Something in relinkly isn't working as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Code to reproduce
+      description: A minimal snippet. Never paste your Rebrandly API key.
+      render: ruby
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message or backtrace
+      render: text
+  - type: input
+    id: gem-version
+    attributes:
+      label: relinkly version
+      placeholder: "1.1.3"
+    validations:
+      required: true
+  - type: input
+    id: ruby-version
+    attributes:
+      label: Ruby version
+      placeholder: "3.4.1"
+    validations:
+      required: true
