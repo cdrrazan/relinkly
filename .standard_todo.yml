@@ -1,0 +1,34 @@
+# Auto generated files with errors to ignore.
+# Remove from this list as you refactor files.
+---
+ignore:
+- Gemfile:
+  - Style/StringLiterals
+- Rakefile:
+  - Style/HashSyntax
+- lib/relinkly.rb:
+  - Style/StringLiterals
+  - Lint/DuplicateMethods
+  - Style/RedundantRegexpArgument
+  - Style/SlicingWithRange
+- lib/relinkly/api.rb:
+  - Style/StringLiterals
+  - Style/HashConversion
+  - Layout/SpaceInsideHashLiteralBraces
+  - Performance/RedundantMerge
+- lib/relinkly/element.rb:
+  - Style/SlicingWithRange
+- lib/relinkly/link.rb:
+  - Style/Alias
+- lib/relinkly/version.rb:
+  - Style/StringLiterals
+- relinkly.gemspec:
+  - Style/Encoding
+  - Layout/EmptyLineAfterMagicComment
+  - Style/StringLiterals
+  - Layout/ExtraSpacing
+  - Layout/SpaceAroundOperators
+- spec/configuration_spec.rb:
+  - Style/StringLiterals
+- spec/relinkly_spec.rb:
+  - Style/StringLiterals
