@@ -19,6 +19,9 @@ module Relinkly
     attr_accessor :name
 
     # @return [String, nil] URL to the workspace avatar image
+    # @note Always nil when built from an API response: {Element#initialize}
+    #   maps the API's +avatarUrl+ key to +avatar_url=+, which this class
+    #   doesn't define.
     attr_accessor :avatarUrl
 
     # @return [Array<Link>] array of links in this workspace

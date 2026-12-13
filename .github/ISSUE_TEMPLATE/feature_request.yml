@@ -1,0 +1,20 @@
+name: Feature request
+description: Suggest a new endpoint or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The problem or use case behind the request.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How you'd like it to work. Link the Rebrandly API docs for the endpoint, if relevant.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
